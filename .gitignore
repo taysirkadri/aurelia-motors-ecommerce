@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Build & Expo outputs
+dist/
+build/
+.expo/
+web-build/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local Git History Setup Script (never push to GitHub)
+setup_git_history.bat
