@@ -2,7 +2,7 @@
 
 > **Course:** ENSTA — SS/IA 2026 · Module **WAMD** (Web & Mobile Application Development)  
 > **Instructor:** Proposed by **Dr. S. SENHADJI**  
-> **Student Name:** `[YOUR FULL NAME]`  
+> **Student Name:** `kadri taysir `  
 > **Store / Brand:** **ORÉA MAISON** — Haute Joaillerie & Horlogerie (`Paris · Algiers`)
 
 ---
