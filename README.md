@@ -14,7 +14,11 @@
 The visual identity blends stark Swiss brutalist-editorial authority (alternating white, concrete gray, and obsidian bands, hairline rules, bold display sans + italic serif + technical monospace) with champagne-gold (`#B89B5E`) accents.
 
 ---
-
+## Live Deployment & Repository
+- **Live Luxury Web Flagship:** https://web-weld-delta-51.vercel.app/
+- **Live REST API (Products):** https://orea-luxury-ecommerce.onrender.com/api/products
+- **GitHub Repository:** https://github.com/taysirkadri/aurelia-motors-ecommerce
+----
 ## Repository Structure
 
 ```text
